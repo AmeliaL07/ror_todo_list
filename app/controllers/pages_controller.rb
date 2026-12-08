@@ -1,1 +1,4 @@
+class PagesController < ApplicationController
+
+end
 
