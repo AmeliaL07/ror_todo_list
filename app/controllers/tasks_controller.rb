@@ -1,5 +1,8 @@
 class TasksController < ApplicationController
   def index
-    @var="Hello World!"
+    @tasks=Talk.all
   end
+
+  def show
+    @task= Task.find(params[:id])
 end
