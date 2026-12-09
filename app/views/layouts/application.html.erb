@@ -24,8 +24,11 @@
   </head>
 
   <body>
-    <a href="/pages/home">Home</a>
-    <%= link_to "Tasks", "/tasks/index" %> 
+    <nav class="navbar">
+      <a class="navbar-brand" href="#">TO-DO List</a>
+      <%= link_to "Pages", "/pages/home" %>
+      <%= link_to "Tasks", "/tasks/index" %> 
+    </nav>
     <%= yield %>
   </body>
 </html>
