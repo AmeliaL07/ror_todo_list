@@ -4,18 +4,23 @@
 <div class="card" style="max-width: 36rem;">
   <div class="card-header d-flex justify-content-between align-items-center">
     <h1 class="h4 mb-0"><%=@task.title%></h1>
-    <span class="badge text-bg-warning"><%=@task.completed%></span>
+    <span class="badge text-bg-warning">
+      <%if @task.completed%>
+            Completed
+        <%else%>
+            Incomplete
+        <%end%>
+    </span>
   </div>
   <div class="card-body">
     <h2 class="h6 text-body-secondary">Description</h2>
     <p class="card-text"><%=@task.description%></p>
   </div>
   <div class="card-footer d-flex justify-content-between align-items-center">
-    <a href="#" class="btn btn-outline-secondary btn-sm">Back to Tasks</a> 
+    <%=link_to "Back to Tasks", "/tasks/index", class:"btn btn-outline-secondary btn-sm"%>
     <small class="text-body-secondary text-end">
       Created: <%=@task.created_at%><br>
       Updated: <%=@task.updated_at%>
     </small>
   </div>
 </div>
-
