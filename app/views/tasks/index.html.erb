@@ -11,15 +11,13 @@
     </tr>
   </thead>
   <tbody>
+    <% @tasks.each do |t| %>
     <tr>
-      <th scope="row">1</th>
-      <td>
-       <% @tasks.each do |t| %>
-        <p><%= t.title %> </p>
-       <% end %>
-      </td>
-     
+      <th scope="row"><%=t.id%></th>
+      <td><%=t.title%></td>
+      <td><%=t.description%></td>
+      <td><%=t.completed%></td>
     </tr>
-
+    <% end %>
   </tbody>
 </table>
