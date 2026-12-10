@@ -3,12 +3,12 @@
 
 <div class="card" style="max-width: 36rem;">
   <div class="card-header d-flex justify-content-between align-items-center">
-    <h1 class="h4 mb-0">Task title yap spot</h1>
-    <span class="badge text-bg-warning">Completion status</span>
+    <h1 class="h4 mb-0"><%=@task.title%></h1>
+    <span class="badge text-bg-warning"><%=@task.completed%></span>
   </div>
   <div class="card-body">
     <h2 class="h6 text-body-secondary">Description</h2>
-    <p class="card-text">Description of task</p>
+    <p class="card-text"><%=@task.description%></p>
   </div>
   <div class="card-footer d-flex justify-content-between align-items-center">
     <a href="#" class="btn btn-outline-secondary btn-sm">Back to Tasks</a>  <%#Doesnt work yet%>

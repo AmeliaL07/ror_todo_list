@@ -15,7 +15,7 @@
     <% @tasks.each do |t| %>
     <tr>
       <th scope="row"><%=t.id%></th>
-      <td><%=t.title%></td>
+      <td> <%=link_to t.title, task_path(id: t.id )%> </td>
       <td><%=t.description%></td>
       <td>
         <%if t.completed%>
@@ -30,4 +30,4 @@
   </tbody>
 </table>
 
-<%= link_to "Temp SHOWPAGE link", tasks_show_path(id: "1")%>
+
