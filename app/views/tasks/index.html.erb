@@ -7,7 +7,7 @@
       <th scope="col">ID</th>
       <th scope="col">Title</th>
       <th scope="col">Description</th>
-      <th scope="col">Completed</th>
+      <th scope="col">Status</th>
     </tr>
   </thead>
   <tbody>
@@ -16,7 +16,14 @@
       <th scope="row"><%=t.id%></th>
       <td><%=t.title%></td>
       <td><%=t.description%></td>
-      <td><%=t.completed%></td>
+      <td>
+        <%if t.completed%>
+            <div>Completed</div> 
+        <%else%>
+            <div>Incomplete</div>
+        <%end%>
+
+      </td>
     </tr>
     <% end %>
   </tbody>
