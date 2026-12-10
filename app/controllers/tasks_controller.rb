@@ -1,6 +1,6 @@
 class TasksController < ApplicationController
   def index
-    @tasks=Talk.all
+    @tasks=Task.all
   end
 
   def show
