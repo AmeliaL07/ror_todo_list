@@ -5,7 +5,7 @@ Rails.application.routes.draw do
   # Can be used by load balancers and uptime monitors to verify that the app is live.
   get "pages/home"
   get "tasks/index"
-  get "tasks/search"
+  get "/search", to: "tasks#search"
   get "tasks/:id", to: "tasks#show", as: :task 
   
   root "pages#home"

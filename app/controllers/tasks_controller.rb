@@ -6,4 +6,9 @@ class TasksController < ApplicationController
   def show
     @task= Task.find(params[:id])
   end
+
+
+  def search
+    @tasks=Task.where("title = ?", "Meow Sesh")
+  end
 end
