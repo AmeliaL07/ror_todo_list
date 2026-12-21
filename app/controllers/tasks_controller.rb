@@ -9,7 +9,7 @@ class TasksController < ApplicationController
 
 
   def search
-    @tasks=Task.where("title LIKE '%o%'")
+    @tasks=Task.where("title LIKE ? or description LIKE ?", "%#{params[:query]}%","%#{params[:query]}%" )
     render "index"
   end
 end
